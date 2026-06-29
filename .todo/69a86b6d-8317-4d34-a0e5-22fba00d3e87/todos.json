@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "content": "读取 school-notice-crawler 现有代码",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "id": "2",
+    "content": "重写 school-notice-crawler 为真实爬虫",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "id": "3",
+    "content": "修改 UniversityList.tsx 只保留西北民族大学",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "id": "4",
+    "content": "修改 UniversityZone.tsx 适配西北民大",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "id": "5",
+    "content": "部署 Edge Function",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "id": "6",
+    "content": "创建每2小时定时任务",
+    "status": "completed",
+    "priority": "high"
+  }
+]

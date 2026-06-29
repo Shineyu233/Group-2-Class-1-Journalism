@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "collectedAt": "2026-06-29T14:18:08.053Z",
+  "edgeFunctions": [
+    {
+      "slug": "competition-crawler",
+      "name": "competition-crawler",
+      "verifyJwt": true
+    },
+    {
+      "slug": "scheduled-crawler",
+      "name": "scheduled-crawler",
+      "verifyJwt": true
+    },
+    {
+      "slug": "school-notice-crawler",
+      "name": "school-notice-crawler",
+      "verifyJwt": false
+    }
+  ],
+  "secretNames": [
+    "SUPABASE_ANON_KEY",
+    "SUPABASE_SERVICE_ROLE_KEY",
+    "SUPABASE_DB_URL",
+    "SUPABASE_URL",
+    "SUPABASE_PUBLIC_URL",
+    "MEOO_PROJECT_API_KEY"
+  ],
+  "hasDatabase": true
+}
